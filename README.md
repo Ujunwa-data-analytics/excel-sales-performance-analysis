@@ -49,9 +49,10 @@ The dataset used in this project is fictional and was created for learning and p
 
 Conclusion
 
-## Dashboard Preview
+![## Dashboard Preview]
+(Sales_Dashboard_Screenshot.png)
 
-Sales_Dashboard_Screenshot.png
+
 
 
 
