@@ -51,7 +51,9 @@ Conclusion
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Dashboard/Sales_dashboard_%20screenshot.png)
+![Sales Performance Dashboard](Dashboard/Sales%20_Dashboard_screenshot.png)
+
+
 
 
 This project strengthened my practical understanding of Excel data analytics, including data cleaning, data modelling, analysis, dashboard development, and business reporting.
