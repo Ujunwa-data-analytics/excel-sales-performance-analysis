@@ -49,6 +49,11 @@ The dataset used in this project is fictional and was created for learning and p
 
 Conclusion
 
+## Dashboard Preview
+
+![Sales Performance Dashboard](Dashboard/Sales_dashboard_%20screenshot.png)
+
+
 This project strengthened my practical understanding of Excel data analytics, including data cleaning, data modelling, analysis, dashboard development, and business reporting.
 
 Learning by doing, one project at a time.
