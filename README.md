@@ -51,7 +51,7 @@ Conclusion
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Dashboard/Sales%20_Dashboard_screenshot.png)
+Sales_Dashboard_Screenshot.png
 
 
 
